@@ -1,0 +1,9 @@
+O banco pode ser criado de duas formas:
+
+A) Migrations do Entity Framework Core (recomendado)
+   cd backend/MdmApi
+   dotnet ef migrations add Inicial
+   dotnet ef database update
+   (a pasta Migrations/ é gerada dentro de backend/MdmApi — inclua-a no commit)
+
+B) Script SQL: execute script_mdm_db.sql no MySQL Workbench.
