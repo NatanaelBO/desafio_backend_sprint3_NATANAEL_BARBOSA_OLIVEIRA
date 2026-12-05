@@ -1,0 +1,5 @@
+Repositório GitHub (front Angular + API ASP.NET Core + banco + docs):
+https://github.com/NatanaelBO/desafio_backend_sprint3_NATANAEL_BARBOSA_OLIVEIRA
+
+API: pasta backend/MdmApi
+Swagger (rodando local): http://localhost:5000/swagger
